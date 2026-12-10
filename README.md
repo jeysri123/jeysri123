@@ -75,7 +75,7 @@
 
 ## 📈 Contribution Graph
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jeysri123&theme=blue&color=00BFFF&line=00BFFF&point=00BFFF&area=true&hide_border=true" width="100%"/>
+  <img src="https://github.pumbas.net/api/contributions/jeysri123?colour=00BFFF&bgColour=0D1117" width="100%" alt="Contribution Graph"/>
 </p>
 ---
 
