@@ -44,8 +44,8 @@
 
 ### 🌐 Tech Interests:
 <p>
-  <img src="https://img.shields.io/badge/AR%2FVR-1E90FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DSA-00BFFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Full_Stack_Development-1572B6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Backend_Development-6DB33F?style=for-the-badge" />
 </p>
 
 ---
