@@ -38,8 +38,8 @@
 
 ### 🧩 UI/UX & Design:
 <p>
-  <img src="https://img.shields.io/badge/Figma-1E90FF?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00BFFF?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
 ### 🌐 Tech Interests:
