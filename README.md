@@ -36,7 +36,7 @@
   <img src="https://img.shields.io/badge/SpringBoot-00BFFF?style=for-the-badge&logo=springboot&logoColor=white" />
 </p>
 
-### 🧩 UI/UX & Design:
+### 🧩 Development Tools & IDEs:
 <p>
   <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
