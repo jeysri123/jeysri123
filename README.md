@@ -19,7 +19,7 @@
 - 🎓 B.Tech Information Technology Graduate from **Karur**
 - 👩‍💻 Passionate about Full Stack Development and Backend Developer
 - 🌱 Currently learning Spring Boot.
-- 🧠 Built projects in **Flashcard Quiz App**, **Daily mood tracker**, and **Plant Management**
+- 🧠 Built projects in **Pay Roll Management System**, **Daily mood tracker**, and **Plant Management**
 - 🏆 Completed NPTEL in **Java**
 - 💡 Always exploring, building, and growing 💙
 
